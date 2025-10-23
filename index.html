@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Autobiography</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: rgb(65, 234, 240);
+            color: #333;
+        }
+
+        header {
+            background-color: #4a90e2;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #2c3e50;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: whitesmoke;
+            padding: 15px 20px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #34495e;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #4a90e2;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: whitesmoke;
+            text-align: center;
+            padding: 15px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+
+            nav a {
+                text-align: center;
+                padding: 10px;
+            }
+        }
+
+        .about-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .about-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 2px solid #4a90e2;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 250px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Autobiography</h1>
+        <p>Let's Get to know me !</p>
+    </header>
+
+    <nav>
+        <a href="#Home">Home</a>
+        <a href="#About">About Me</a>
+        <a href="#Educational Journey">Educational Journey</a>
+        <a href="#What I want to become in the future">What I want to become in the future</a>
+        <a href="#Achievements">Achievements</a>
+        <a href="#Hobbies">Hobbies</a>
+    </nav>
+
+    <style>
+        section p {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+    </style>
+
+    <section id="Home">
+        <h2>Home</h2>
+        <p>Hello and welcome to my personal autobiography. In this page, I’ll be sharing my life story — who I am, the
+            lessons I’ve learned from my educational journey, the dreams I hope to achieve, and the things I love to do.
+            Through this, I want to let you know more about my experiences, my interests, and the person I continue to
+            become.</p>
+    </section>
+
+    <section id="About">
+        <h2>About Me</h2>
+
+
+
+        <div class="about-container">
+            <img src="data:image/jpeg;base64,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"
+                alt="Rocille S. Codiñera" class="about-img">
+
+            <div class="about-text">
+                <p>My name is Rocille S. Codiñera, and I was born on April 24, 2007 in Lapu-Lapu City, Cebu. I am
+                    currently a college student taking up Industrial Technology (IT) at Lapu-Lapu City College, but
+                    during my Senior High School years, I was an Accountancy, Business, and Management (ABM) student at
+                    Babag National High School. I live in Timpolok, Babag, Lapu-Lapu City, together with my family, who
+                    have always been my greatest source of love, strength, and motivation.</p>
+    </section>
+
+
+    <section id="Educational Journey">
+        <h2>Educational Journey</h2>
+        <p>My educational journey has been a big part of who I am today. Over the years, I’ve learned many lessons — not
+            just from books, but also from experiences that taught me patience, effort, and the importance of believing
+            in myself.</p>
+
+        <p>When I was an ABM student, I started to develop an interest in business and management. I learned how to
+            plan, lead, and make good decisions. Those lessons helped me become more confident and responsible. At that
+            time, I dreamed of having my own business and becoming independent. But as I grew older, my interests
+            started to change.</p>
+
+        <p>When I entered college, I decided to pursue Industrial Technology because I became more curious about
+            computers, machines, and how technology influences our daily lives. I realized that I wanted to become an IT
+            professional — someone who can use technical knowledge and creativity to solve problems and contribute to
+            modern innovation. Even though my plans changed, I believe that my background in business will still be
+            useful because technology and business often go hand in hand.</p>
+    </section>
+
+
+    <section id="What I want to become in the future">
+        <h2>What I want to become in the future</h2>
+        <p>In the future, I see myself as a successful IT professional who continues to learn and grow. I want to make
+            my family proud, give back to the community, and maybe one day combine my interests in technology and
+            business by starting my own company. I believe that with hard work, faith, and determination, I can achieve
+            all my goals and create a life filled with purpose and success.</p>
+    </section>
+
+
+
+
+    <section id="Achievements">
+        <h2>Achievements</h2>
+        <p>
+            During my school years, I worked hard to do my best in everything I did.
+            I was proud to graduate with honors in both Junior High and Senior High.
+            One of the most memorable experiences for me was creating my own business plan in Senior High, where I
+            learned the value of creativity and responsibility.
+            I also achieved the highest profit margin during our school business activity, which made me feel proud and
+            thankful for all the effort I put in.
+            These achievements remind me that hard work and determination always lead to good results.
+        </p>
+    </section>
+
+    <section id="Hobbies">
+        <h2>Hobbies</h2>
+        <p>
+            During my free time, I enjoy doing different activities that help me relax and express myself.
+            I love spending quiet moments reading books, as they allow me to explore new ideas and stories that inspire
+            me.
+            On weekends, I usually go jogging to stay active, healthy, and clear my mind.
+            Playing video games is another hobby I truly enjoy because it helps me unwind and connect with my friends.
+            I also love listening to music, which brings me peace and comfort whenever I need to relax.
+            and of course, watching anime is one of my favorite pastimes, as it never fails to entertain me with its
+            creative stories and characters.
+        </p>
+    </section>
+
+
+    <footer>
+        &copy; 2025 Rocille S. Codiñera. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
